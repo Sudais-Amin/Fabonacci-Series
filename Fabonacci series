@@ -1,0 +1,23 @@
+#include<iostream>
+using namespace std;
+int main(){
+	int size;
+	cout<<"Enter the No. of Terms : "; cin>>size;
+
+	int first = 0 , second = 1 , next;
+cout<<endl;
+cout<<endl;
+cout<<endl;
+cout<<"-----------  OUTPUT  ---------------------"<<endl;
+	
+cout<<"Febonaci Series : "<<endl;	
+	for(int i=0 ; i<size ; i++)
+{
+	cout<<first<<"  ";
+	next = first + second;
+	first = second;
+	second = next;
+	
+}	
+
+}
